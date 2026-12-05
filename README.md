@@ -44,7 +44,7 @@ The application allows students to add new profiles, view saved profiles, search
 ## All of stored profiles
   <img width="1093" height="887" alt="image" src="https://github.com/user-attachments/assets/cc72dbf0-f4d2-43bf-9501-efac4be715a1" />
   
-## Search the name and filter the hobbes
+## Search the name and filter the hobbies
   <img width="1077" height="737" alt="image" src="https://github.com/user-attachments/assets/c2d6a235-36bc-4146-ad9e-7fb02d57bf63" />
   
   <img width="1097" height="836" alt="image" src="https://github.com/user-attachments/assets/d7246176-a021-42db-a21e-12fd8fc7f080" />
