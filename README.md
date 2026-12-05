@@ -26,17 +26,6 @@ The application allows students to add new profiles, view saved profiles, search
 * Delete profiles with browser confirmation before executing deletion.
 * Warm beige and coffee card styling using clean system sans-serif typography.
 
-## Database Setup
-1. Start the Apache Derby Network Server on port 1527.
-2. Connect to jdbc:derby://localhost:1527/StudentProfilesDB using username app and password app.
-3. Run the statements in database.sql to create the APP.PROFILE table and insert sample student records.
-
-## How to Run
-1. Open the project folder in NetBeans IDE.
-2. Start Apache Derby Network Server and ensure GlassFish Server is configured and running.
-3. Run database.sql to set up StudentProfilesDB and APP.PROFILE.
-4. Right-click the project and select Clean and Build, then select Run.
-
 ## Student Information
 * Name: AQIL ISAAC BIN ABDUL RAZAK
 * Class: CDCS2404A
